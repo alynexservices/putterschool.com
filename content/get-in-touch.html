@@ -1,133 +1,98 @@
-+++
-date = "2015-11-26T13:53:08+02:00"
-title = "Get In Touch"
-+++
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Putter Studio Redirect</title>
 
-<main class="main" role="main">
-    <div class="l-section l-section--short purple">
-        <div class="header header--section">
-            <img class="header__logo" src="/assets/images/general/logo-purple-150x80.png" width="150" height="80" alt="Putter School Logo">
-            <h3 class="hN">Let’s Connect</h3>
-        </div>
-        <div class="l-wrapper l-wrapper--narrow">
-            <form class="form" id="form-enquiry" accept-charset="UTF-8" name="contact" action="/get-in-touch-confirmation" netlify>
-                <input type="hidden" name="utf8" value="✓">
-                <p>Fill this out if you’d like Andrew Putter to contact you.</p>
-                <br>
-                <h3><mark class="mark--aqua">For Students</mark></h3>
+  <!-- Load Brandon Grotesque font from Typekit -->
+  <script src="//use.typekit.net/ljr0lgq.js"></script>
+  <script>try{Typekit.load({ async: true });}catch(e){}</script>
 
-                <label class="label" for="student-name">
-                    Student Name
-                    <input class="input" type="text" id="student-name" name="student-name" placeholder="e.g. Jaden Smith">
-                </label>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0C83FF;
+      color: #fff;
+      font-family: "brandon-grotesque", "Brandon Grotesque", sans-serif;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      height: 100vh;
+      padding: 40px 60px;
+      text-align: left;
+    }
 
-                <label class="label" for="student-email">
-                    Email Address
-                    <input class="input" type="email" id="student-email" name="student-email" placeholder="e.g. willardsmith@email.com">
-                </label>
+    .container {
+      max-width: 700px;
+    }
 
-                <label class="label" for="student-number">
-                    Contact Number
-                    <input class="input" type="tel" id="student-number" name="student-number" placeholder="xxxxxxxxxx">
-                </label>
+    .logo {
+      width: 60px;
+      height: auto;
+      margin-bottom: 40px;
+    }
 
-                <h4>Grade</h4>
-                <div class="fieldset">
-                    <label for="radio-grade-9" class="label label--radio label--inline">
-                        <input type="radio" id="radio-grade-9" name="grade" value="9"> 9
-                    </label>
+    p {
+      margin: 20px 0;
+      line-height: 1.6;
+      font-weight: 400;
+    }
 
-                    <label for="radio-grade-10" class="label label--radio label--inline">
-                        <input type="radio" id="radio-grade-10" name="grade" value="10"> 10
-                    </label>
+    strong a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
 
-                    <label for="radio-grade-11" class="label label--radio label--inline">
-                        <input type="radio" id="radio-grade-11" name="grade" value="11"> 11
-                    </label>
+    strong a:hover {
+      text-decoration: underline;
+    }
 
-                    <label for="radio-grade-12" class="label label--radio label--inline">
-                        <input type="radio" id="radio-grade-12" name="grade" value="12"> 12
-                    </label>
+    .contact-link {
+      color: #fff;
+      text-decoration: underline;
+      font-weight: 400;
+    }
 
-                    <label for="radio-grade-12" class="label label--radio label--inline">
-                        <input type="radio" id="radio-grade-other" name="grade" value="Other"> Other
-                    </label>
-                </div>
+    .contact-link:hover {
+      text-decoration: none;
+    }
 
-                <label class="label" for="school">
-                    School
-                    <input class="input" type="text" id="school" name="school" placeholder="e.g. Rondebosch Boys High">
-                </label>
+    @media (min-width: 768px) {
+      body {
+        font-size: 24px;
+      }
+    }
 
-                <br>
-                <h3><mark class="mark--aqua">For Parents</mark></h3>
+    @media (max-width: 767px) {
+      body {
+        font-size: 20px;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img 
+      src="/images/logo-mark-white-64x64.png" 
+      alt="Putter Studio Logo" 
+      class="logo" 
+    />
 
-                <label class="label" for="parent-name">
-                    Parent/Guardian Full Name
-                    <input class="input" type="text" id="parent-name" name="parent-name" placeholder="e.g. Willard Smith">
-                </label>
+    <p>You’ve reached our old website!</p>
+     <p>We are now Putter Studio (formerly Putter School)</p>
+    <p>We’ve updated our name and moved to a new home online.</p>
 
-                <label class="label" for="parent-email">
-                    Email Address
-                    <input class="input" type="email" id="parent-email" name="parent-email" placeholder="e.g. willardsmith@email.com">
-                </label>
+    <p>
+      Please visit us at:
+      <strong><a href="https://putterstudio.co.za" target="_blank">putterstudio.co.za</a></strong>
+    </p>
 
-                <label class="label" for="parent-number">
-                    Contact Number
-                    <input class="input" type="tel" id="parent-number" name="parent-number" placeholder="xxxxxxxxxx">
-                </label>
-
-                <input class="btn btn--purple" type="submit" value="Submit">
-            </form>
-        </div>
-    </div>
-    <div class="l-section l-section--aqua l-section--short">
-        <div class="l-wrapper l-wrapper--narrow">
-            <h1>Still not sure? Check out the <a class="purple" href="/hall-of-fame">Hall of Fame</a></h1>
-            <div class="slick carousel js-carousel">
-                <div>
-                    <img src="/assets/images/student/daniel-ting-chong-600x390.jpg" width="600" height="390" alt="Daniel Ting Chong">
-                    <div class="carousel-inner">
-                        <h3 class="carousel__title">Daniel Ting Chong</h3>
-                        <span class="carousel__label">Graphic Designer</span>
-                    </div>
-                </div>
-                <div>
-                    <img src="/assets/images/student/paul-ward-600x390.jpg" width="600" height="390" alt="Paul Ward">
-                    <div class="carousel-inner">
-                        <h3 class="carousel__title">Paul Ward</h3>
-                        <span class="carousel__label">Photographer</span>
-                    </div>
-                </div>
-                <div>
-                    <img src="/assets/images/student/maciek-strychalski-600x390.jpg" width="600" height="390" alt="Maciek Strychalski">
-                    <div class="carousel-inner">
-                        <h3 class="carousel__title">Maciek Strychalski</h3>
-                        <span class="carousel__label">Game Designer</span>
-                    </div>
-                </div>
-                <div>
-                    <img src="/assets/images/student/warren-lewis-600x390.jpg" width="600" height="390" alt="Warren Lewis">
-                    <div class="carousel-inner">
-                        <h3 class="carousel__title">Warren Lewis</h3>
-                        <span class="carousel__label">Street Artist</span>
-                    </div>
-                </div>
-                <div>
-                    <img src="/assets/images/student/christopher-bisset-600x390.jpg" width="600" height="390" alt="Chris Bisset">
-                    <div class="carousel-inner">
-                        <h3 class="carousel__title">Chris Bisset</h3>
-                        <span class="carousel__label">Architect</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="l-section l-section--short purple">
-        <div class="box box--purple box--inline">
-            <div class="box-inner">
-                <h2 class="hN hN--caps">Do what you want</h2>
-            </div>
-        </div>
-    </div>
-</main>
+    <p>
+      <a href="https://putterstudio.co.za/get-in-touch" target="_blank" class="contact-link">Get in touch here!</a>
+    </p>
+  </div>
+</body>
+</html>
