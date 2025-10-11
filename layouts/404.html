@@ -1,11 +1,98 @@
-{{ partial "header" . }}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Putter Studio Redirect</title>
 
-<main class="main" role="main">
-    <div class="l-section u-align--center">
-        <h1>Page Not Found</h1>
-        <p>Sorry, but the page you were trying to view does not exist.</p>
-        <a class="btn" href="/">Home</a>
-    </div>
-</main>
+  <!-- Load Brandon Grotesque font from Typekit -->
+  <script src="//use.typekit.net/ljr0lgq.js"></script>
+  <script>try{Typekit.load({ async: true });}catch(e){}</script>
 
-{{ partial "footer" . }}
+  <style>
+    body {
+      margin: 0;
+      background-color: #0C83FF;
+      color: #fff;
+      font-family: "brandon-grotesque", "Brandon Grotesque", sans-serif;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      height: 100vh;
+      padding: 40px 60px;
+      text-align: left;
+    }
+
+    .container {
+      max-width: 700px;
+    }
+
+    .logo {
+      width: 60px;
+      height: auto;
+      margin-bottom: 40px;
+    }
+
+    p {
+      margin: 20px 0;
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    strong a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    strong a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-link {
+      color: #fff;
+      text-decoration: underline;
+      font-weight: 400;
+    }
+
+    .contact-link:hover {
+      text-decoration: none;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        font-size: 24px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      body {
+        font-size: 20px;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img 
+      src="/images/logo-mark-white-64x64.png" 
+      alt="Putter Studio Logo" 
+      class="logo" 
+    />
+
+    <p>You’ve reached our old website!</p>
+     <p>We are now Putter Studio (formerly Putter School)</p>
+    <p>We’ve updated our name and moved to a new home online.</p>
+
+    <p>
+      Please visit us at:
+      <strong><a href="https://putterstudio.co.za" target="_blank">putterstudio.co.za</a></strong>
+    </p>
+
+    <p>
+      <a href="https://putterstudio.co.za/get-in-touch" target="_blank" class="contact-link">Get in touch here!</a>
+    </p>
+  </div>
+</body>
+</html>
